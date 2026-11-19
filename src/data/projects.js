@@ -38,6 +38,14 @@ const projects = [
     tags: ["React", "TypeScript", "Firebase", "Leaflet"],
     liveUrl: "https://localfind-fb.web.app/",
     githubUrl: "https://github.com/michael101831/local-events-finder",
+  },
+  {
+    id: 6,
+    title: "Statement Sorter",
+    description: "Upload a bank CSV and see spending habits, monthly caps, and how long a shared savings total will take to cover your goals.",
+    tags: ["C#", ".NET", "HTML", "CSS", "JavaScript"],
+    liveUrl: "https://statement-sorter-fb.web.app/",
+    githubUrl: "https://github.com/michael101831/statement-sorter",
   }
 
 ];
